@@ -117,8 +117,8 @@ function generateCaptcha() {
     const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789@#$%&";
     currentCaptcha = "";
 
-    // Generate 8-character captcha
-    for (let i = 0; i < 8; i++) {
+    // Generate 4-character captcha
+    for (let i = 0; i < 4; i++) {
         currentCaptcha += chars.charAt(Math.floor(Math.random() * chars.length));
     }
 
